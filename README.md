@@ -1,16 +1,74 @@
-# welpaper_app
+# 🖼️ Wallpaper App (Flutter)
 
-A new Flutter project.
+This is my **first Flutter application**, created to learn and practice Flutter UI, layouts, and navigation.  
+The app displays wallpapers in a grid view and allows users to preview them in full screen.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📌 About the App
 
-A few resources to get you started if this is your first Flutter project:
+- **App Name:** Wallpaper App  
+- **Category:** Gallery / Wallpaper  
+- **Platform:** Android  
+- **Framework:** Flutter  
+- **Purpose:** Learning Flutter fundamentals  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project helped me understand how Flutter widgets work together to build a clean and responsive UI.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## ✨ Features
+
+- 📂 Category-wise wallpapers  
+- 🧱 GridView layout  
+- 🔍 Full screen wallpaper preview  
+- 🎨 Simple & clean UI  
+- 📱 Mobile friendly design  
+
+---
+
+## 🛠 Tech Stack
+
+- **Flutter (Dart)**
+- **Material Design**
+
+---
+
+## 📱 App Screenshots
+
+### 🟣 Home Screen
+Displays wallpaper categories and grid layout.
+
+<p align="center">
+  <img src="images/img1.jpg" width="220"/>
+</p>
+
+---
+
+### 🟣 Category Screen
+Shows wallpapers based on selected category.
+
+<p align="center">
+  <img src="images/img2.jpg" width="220"/>
+</p>
+
+---
+
+### 🟣 Wallpaper Grid
+Multiple wallpapers displayed in a grid view.
+
+<p align="center">
+  <img src="images/img3.jpg" width="220"/>
+</p>
+
+---
+
+### 🟣 Full Screen Preview
+Wallpaper preview in full screen mode.
+
+<p align="center">
+  <img src="images/img4.jpg" width="220"/>
+</p>
+
+---
+
